@@ -1,8 +1,8 @@
-Repository: pending — no remote URL configured.
+Repository: https://github.com/NTTH7419/seminar-yjs-lww
 
 # Offline note editing: Yjs versus whole-note LWW
 
-Status: Step 1 draft, 2026-12-15. No measurements have been collected.
+Status: Step 2 draft, 2026-12-16. The harness passed its validation batch. Final measurements and analysis are pending Step 3.
 
 ## Question
 
@@ -24,7 +24,7 @@ The main scenario uses 10,240 initial bytes and 10 insertions per client. Sensit
 
 ## Findings and recommendation
 
-Pending actual runs. No empirical percentage, size, or recommendation is claimed yet.
+See the [Step 2 check](docs/STEP2.md) for the validation procedure. Run `npm run measure` to generate a fresh batch. Final findings and the recommendation will follow the Step 3 reproduction run.
 
 ## Limits
 

@@ -1,6 +1,6 @@
 # Kế hoạch seminar: Yjs so với last-write-wins khi chỉnh sửa offline
 
-> Cập nhật 15/12/2026: Bước 1 đã chốt thiết kế tại [docs/STEP1.md](docs/STEP1.md), nguồn tại [docs/SOURCES.md](docs/SOURCES.md), và bản nháp [REPORT.md](REPORT.md). Phiên bản Yjs được khóa bằng package.json/package-lock.json. Chưa chạy benchmark. Lịch ở mục 5 là lịch dự kiến ban đầu; các mốc trước 15/12 đã qua. Ưu tiên tiếp theo là bộ đo và kết quả trước hạn 17/12, 22:00. Chưa commit.
+> Cập nhật 16/12/2026: Bước 1 đã chốt [thiết kế](docs/STEP1.md) và [nguồn](docs/SOURCES.md). Bước 2 đã triển khai bộ đo và kiểm tra đủ 50 cặp, xem [báo cáo kiểm tra](docs/STEP2.md). Bước 3 sẽ chạy lại từ bản sao sạch và chốt kết quả cho báo cáo. Các mốc trong mục 5 là lịch dự kiến ban đầu.
 
 ## 1. Câu hỏi và phạm vi
 

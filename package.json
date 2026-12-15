@@ -5,5 +5,9 @@
   "type": "module",
   "engines": { "node": "24.x" },
   "packageManager": "npm@11.16.0",
+  "scripts": {
+    "measure": "node src/measure.js",
+    "measure:smoke": "node --test test/smoke.test.js"
+  },
   "dependencies": { "yjs": "13.6.33" }
 }

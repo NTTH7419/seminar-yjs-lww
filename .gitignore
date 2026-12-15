@@ -1,2 +1,6 @@
 node_modules/
 .npm-cache/
+
+# Generated benchmark runs. Keep the evidence cited in the final report.
+/results/*
+!/results/official/

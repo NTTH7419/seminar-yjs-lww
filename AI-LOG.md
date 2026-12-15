@@ -13,3 +13,17 @@ Asked for: carrying out the seminar plan step by step, starting with Step 1, rep
 Kept: the registered question, paired offline insertion workload, official Yjs API references, and exact Yjs 13.6.33 dependency pin verified against the tagged package manifest; npm generated the dependency lockfile.
 Changed: clarified the original plan's ambiguous run count as five fixed-seed observations per scenario/order/engine, and narrowed the size metric to document payload. Reading the two serializer definitions showed that they do not measure an entire database or equivalent surviving content. Added visible-text byte controls and an independent full-text oracle to the protocol.
 Rejected: interpreting the cross-engine size difference as pure CRDT overhead, since LWW may have lost content. Also rejected treating the December 4 schedule as current: the session date is December 15. The report remains a draft with no measured results or invented repository URL.
+
+## 2026-12-16 — Step 2: benchmark and correctness checks
+Tool: Codex (OpenAI).
+Asked for: implementing the measurement harness and checking it against the Step 1 protocol.
+Kept: the paired workloads, frozen snapshots for LWW, Yjs state-vector synchronization, independent final-text checks, and raw JSON logs. The hand-calculated fixture and other smoke checks passed, and the full 50-pair validation batch was checked against its summary.
+Changed: documented native Node commands for optional output and summary paths after running the original npm argument forwarding command in PowerShell and seeing the output path misparsed.
+Rejected: using `npm run measure -- --output <path>` in the instructions for this shell. The default `npm run measure` and the direct Node summary command ran successfully.
+
+## 2026-12-16 — generated benchmark results
+Tool: Codex (OpenAI).
+Asked for: ignoring generated results so that readers can clone the source and run the benchmark themselves.
+Kept: the benchmark commands and the raw logs from local validation.
+Changed: ignored generated batches and updated the documentation to point readers to the output of their own run.
+Rejected: ignoring the official evidence directory as well, because the rubric requires the raw logs behind the submitted numbers.
