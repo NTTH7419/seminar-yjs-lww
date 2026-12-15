@@ -1,6 +1,6 @@
 # Kế hoạch seminar: Yjs so với last-write-wins khi chỉnh sửa offline
 
-> Cập nhật 16/12/2026: Bước 1 đã chốt [thiết kế](docs/STEP1.md) và [nguồn](docs/SOURCES.md). Bước 2 đã triển khai bộ đo và kiểm tra đủ 50 cặp, xem [báo cáo kiểm tra](docs/STEP2.md). Bước 3 sẽ chạy lại từ bản sao sạch và chốt kết quả cho báo cáo. Các mốc trong mục 5 là lịch dự kiến ban đầu.
+> Cập nhật 16/12/2026: Bước 1 đã chốt [thiết kế](docs/STEP1.md) và [nguồn](docs/SOURCES.md). Bước 2 đã triển khai và kiểm tra bộ đo, xem [báo cáo kiểm tra](docs/STEP2.md). Bước 3 đã chạy lại từ bản clone sạch của commit `9c5276d`, chốt [batch chính thức](results/official/summary.json) và cập nhật [báo cáo](REPORT.md). Các mốc trong mục 5 là lịch dự kiến ban đầu.
 
 ## 1. Câu hỏi và phạm vi
 

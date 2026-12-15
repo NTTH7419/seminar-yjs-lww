@@ -3,27 +3,41 @@
 ## 2026-12-04 — seminar study plan
 Tool: Codex (OpenAI).
 Asked for: a detailed plan for measuring retained edits (%) and serialized document size (bytes) when two users edit different parts of one note offline, comparing Yjs with last-write-wins (LWW) synchronization.
-Kept: the experiment plan in `PLAN.md`, including paired inputs, both reconnect orders, raw logs, repeated runs, and deliverables traced to the seminar rubric.
-Changed: framed the expected retained-edit outcome as a hypothesis rather than a result, because no benchmark had been run; the actual numbers must come from the future measurement logs.
-Rejected: a general claim about all LWW systems. The planned baseline is specifically whole-note snapshot LWW, so results cannot be generalized to field-level or section-level LWW.
+Kept: the registered question and the plan in `PLAN.md`, which the user chose to use when asking to begin Step 1. The plan pairs the same note and offline edits across both engines, tests both reconnect orders, and defines how to measure retained edits and serialized size.
+Changed: None
+Rejected: None
+
+## 2026-12-15 — Git setup and AI log format
+Tool: Codex (OpenAI).
+Asked for: initializing Git and adding an AI log using the course template.
+Kept: the local Git repository at the seminar project root. The user later asked Codex to create the first project commit in that repository.
+Changed: the user clarified that the course template was a format to fill in. Codex replaced the copied instructions with dated entries describing the work it actually performed and the feedback the user gave.
+Rejected: the first `AI-LOG.md` contained the course instructions and a sample about a different assignment. The user pointed out that the file needed to document the actual seminar work.
 
 ## 2026-12-15 — Step 1: question, sources and measurement design
 Tool: Codex (OpenAI).
 Asked for: carrying out the seminar plan step by step, starting with Step 1, reporting the work in detail, and making no commits without an explicit instruction.
-Kept: the registered question, paired offline insertion workload, official Yjs API references, and exact Yjs 13.6.33 dependency pin verified against the tagged package manifest; npm generated the dependency lockfile.
-Changed: clarified the original plan's ambiguous run count as five fixed-seed observations per scenario/order/engine, and narrowed the size metric to document payload. Reading the two serializer definitions showed that they do not measure an entire database or equivalent surviving content. Added visible-text byte controls and an independent full-text oracle to the protocol.
-Rejected: interpreting the cross-engine size difference as pure CRDT overhead, since LWW may have lost content. Also rejected treating the December 4 schedule as current: the session date is December 15. The report remains a draft with no measured results or invented repository URL.
+Kept: the measurement protocol and verified sources in `docs/STEP1.md` and `docs/SOURCES.md`, plus the exact Yjs dependency lock. The user authorized committing this design and then asked to implement it. The protocol uses server receipt order for whole-note LWW, pairs five fixed seeds under both reconnect orders, and measures visible UTF-8 text alongside serialized state.
+Changed: None
+Rejected: None
 
 ## 2026-12-16 — Step 2: benchmark and correctness checks
 Tool: Codex (OpenAI).
 Asked for: implementing the measurement harness and checking it against the Step 1 protocol.
-Kept: the paired workloads, frozen snapshots for LWW, Yjs state-vector synchronization, independent final-text checks, and raw JSON logs. The hand-calculated fixture and other smoke checks passed, and the full 50-pair validation batch was checked against its summary.
-Changed: documented native Node commands for optional output and summary paths after running the original npm argument forwarding command in PowerShell and seeing the output path misparsed.
-Rejected: using `npm run measure -- --output <path>` in the instructions for this shell. The default `npm run measure` and the direct Node summary command ran successfully.
+Kept: the benchmark and its correctness checks, which the user explicitly asked to keep in commit `9c5276d`. The runner applies the same offline edits to Yjs and LWW. The hand-calculated fixture checks the result under both reconnect orders, and the full validation covers replica convergence, restored text, and agreement between the raw logs and their summary.
+Changed: None
+Rejected: None
 
 ## 2026-12-16 — generated benchmark results
 Tool: Codex (OpenAI).
 Asked for: ignoring generated results so that readers can clone the source and run the benchmark themselves.
-Kept: the benchmark commands and the raw logs from local validation.
-Changed: ignored generated batches and updated the documentation to point readers to the output of their own run.
-Rejected: ignoring the official evidence directory as well, because the rubric requires the raw logs behind the submitted numbers.
+Kept: the policy of keeping the benchmark reproducible from a clone and tracking the official evidence in `results/official/`. The user later named that directory as the destination for the Step 3 logs.
+Changed: the user asked to keep generated results out of Git so readers could run the measurement themselves. Codex added the output directories to `.gitignore`, updated the README to explain how to create and read a new batch, and verified that a run still passed all 50 pairs.
+Rejected: None
+
+## 2026-12-16 — Step 3: official run from a clean clone
+Tool: Codex (OpenAI).
+Asked for: committing Step 2, reproducing the measure from a clean clone, and saving and reporting the official logs.
+Kept: the clean-clone run and the evidence the user requested in `results/official/`. The batch was produced from commit `9c5276d` after a fresh install from the lockfile. It includes 50 raw pair records, the summary and the run provenance. The findings in `REPORT.md` were checked against those records.
+Changed: None
+Rejected: Using the Step 2 validation results as the official results. The user required a fresh run from a clean clone and asked to save its raw logs in `results/official/`.

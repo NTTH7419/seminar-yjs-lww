@@ -1,0 +1,523 @@
+{
+  "schema_version": 1,
+  "batch": "official",
+  "status": "passed",
+  "started_at_utc": "2026-12-15T18:34:10.495Z",
+  "runtime": {
+    "node": "v24.18.0",
+    "yjs": "13.6.33",
+    "platform": "win32",
+    "release": "10.0.26300",
+    "arch": "x64",
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12500H"
+  },
+  "source_sha256": {
+    "workload.js": "75766c866ee1c33920d952cbda776e6d2222abe688265227ffb09568226c0feb",
+    "sync.js": "074c0ee0a74a71ea2b3b93b517ebb760f05686478fb4a5795723cb9429348fe3",
+    "measure.js": "db14d52789fd9621f19e71ca07db908f8ecb787957ebb4f40b70dbafad8e9d92",
+    "summary.js": "788f6e420c0d085618c3a9c76fa08540652e710e2be7967368b1548b246e16f2"
+  },
+  "lockfile_sha256": "1e3feb144bc633e4867b801b2d343e7e4349cb28191cc98357b73f1b8a9b50ef",
+  "scenarios": [
+    {
+      "name": "main",
+      "initialBytes": 10240,
+      "editsPerClient": 10
+    },
+    {
+      "name": "small-note",
+      "initialBytes": 1024,
+      "editsPerClient": 10
+    },
+    {
+      "name": "large-note",
+      "initialBytes": 102400,
+      "editsPerClient": 10
+    },
+    {
+      "name": "few-edits",
+      "initialBytes": 10240,
+      "editsPerClient": 1
+    },
+    {
+      "name": "many-edits",
+      "initialBytes": 10240,
+      "editsPerClient": 50
+    }
+  ],
+  "orders": [
+    [
+      "A",
+      "B"
+    ],
+    [
+      "B",
+      "A"
+    ]
+  ],
+  "seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "engines": [
+    "lww",
+    "yjs"
+  ],
+  "pairs": [
+    {
+      "id": "main-AB-101",
+      "scenario": "main",
+      "seed": 101,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "main-BA-101",
+      "scenario": "main",
+      "seed": 101,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "small-note-AB-101",
+      "scenario": "small-note",
+      "seed": 101,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "small-note-BA-101",
+      "scenario": "small-note",
+      "seed": 101,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "large-note-AB-101",
+      "scenario": "large-note",
+      "seed": 101,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "large-note-BA-101",
+      "scenario": "large-note",
+      "seed": 101,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "few-edits-AB-101",
+      "scenario": "few-edits",
+      "seed": 101,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "few-edits-BA-101",
+      "scenario": "few-edits",
+      "seed": 101,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "many-edits-AB-101",
+      "scenario": "many-edits",
+      "seed": 101,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "many-edits-BA-101",
+      "scenario": "many-edits",
+      "seed": 101,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "main-AB-202",
+      "scenario": "main",
+      "seed": 202,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "main-BA-202",
+      "scenario": "main",
+      "seed": 202,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "small-note-AB-202",
+      "scenario": "small-note",
+      "seed": 202,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "small-note-BA-202",
+      "scenario": "small-note",
+      "seed": 202,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "large-note-AB-202",
+      "scenario": "large-note",
+      "seed": 202,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "large-note-BA-202",
+      "scenario": "large-note",
+      "seed": 202,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "few-edits-AB-202",
+      "scenario": "few-edits",
+      "seed": 202,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "few-edits-BA-202",
+      "scenario": "few-edits",
+      "seed": 202,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "many-edits-AB-202",
+      "scenario": "many-edits",
+      "seed": 202,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "many-edits-BA-202",
+      "scenario": "many-edits",
+      "seed": 202,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "main-AB-303",
+      "scenario": "main",
+      "seed": 303,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "main-BA-303",
+      "scenario": "main",
+      "seed": 303,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "small-note-AB-303",
+      "scenario": "small-note",
+      "seed": 303,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "small-note-BA-303",
+      "scenario": "small-note",
+      "seed": 303,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "large-note-AB-303",
+      "scenario": "large-note",
+      "seed": 303,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "large-note-BA-303",
+      "scenario": "large-note",
+      "seed": 303,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "few-edits-AB-303",
+      "scenario": "few-edits",
+      "seed": 303,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "few-edits-BA-303",
+      "scenario": "few-edits",
+      "seed": 303,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "many-edits-AB-303",
+      "scenario": "many-edits",
+      "seed": 303,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "many-edits-BA-303",
+      "scenario": "many-edits",
+      "seed": 303,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "main-AB-404",
+      "scenario": "main",
+      "seed": 404,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "main-BA-404",
+      "scenario": "main",
+      "seed": 404,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "small-note-AB-404",
+      "scenario": "small-note",
+      "seed": 404,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "small-note-BA-404",
+      "scenario": "small-note",
+      "seed": 404,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "large-note-AB-404",
+      "scenario": "large-note",
+      "seed": 404,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "large-note-BA-404",
+      "scenario": "large-note",
+      "seed": 404,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "few-edits-AB-404",
+      "scenario": "few-edits",
+      "seed": 404,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "few-edits-BA-404",
+      "scenario": "few-edits",
+      "seed": 404,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "many-edits-AB-404",
+      "scenario": "many-edits",
+      "seed": 404,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "many-edits-BA-404",
+      "scenario": "many-edits",
+      "seed": 404,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "main-AB-505",
+      "scenario": "main",
+      "seed": 505,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "main-BA-505",
+      "scenario": "main",
+      "seed": 505,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "small-note-AB-505",
+      "scenario": "small-note",
+      "seed": 505,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "small-note-BA-505",
+      "scenario": "small-note",
+      "seed": 505,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "large-note-AB-505",
+      "scenario": "large-note",
+      "seed": 505,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "large-note-BA-505",
+      "scenario": "large-note",
+      "seed": 505,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "few-edits-AB-505",
+      "scenario": "few-edits",
+      "seed": 505,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "few-edits-BA-505",
+      "scenario": "few-edits",
+      "seed": 505,
+      "order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "many-edits-AB-505",
+      "scenario": "many-edits",
+      "seed": 505,
+      "order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "many-edits-BA-505",
+      "scenario": "many-edits",
+      "seed": 505,
+      "order": [
+        "B",
+        "A"
+      ]
+    }
+  ],
+  "failed_pairs": 0,
+  "finished_at_utc": "2026-12-15T18:34:11.123Z"
+}

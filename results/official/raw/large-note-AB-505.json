@@ -1,0 +1,275 @@
+{
+  "id": "large-note-AB-505",
+  "scenario": "large-note",
+  "seed": 505,
+  "reconnect_order": [
+    "A",
+    "B"
+  ],
+  "engines": {
+    "lww": {
+      "status": "passed",
+      "engine": "lww",
+      "initial_sha256": "38680b76195dddf6cd59ca12254c8cc40aa8d176b63f3da7455aaca57df4d625",
+      "workload_sha256": "7717e9de7403d7eb9f09eafd6765ea2bb1aeb66e705e514a52d4a6616e933ccf",
+      "final_sha256": "1c42117a0a75c2a5028df029db6c29cd6198a7c15f02ba3b651b609db25da99c",
+      "oracle_sha256": "1c42117a0a75c2a5028df029db6c29cd6198a7c15f02ba3b651b609db25da99c",
+      "offline_sha256": {
+        "A": "3f1c1939a7dfdd16a9244f97aa246fe2569cd9ae29f2a73e382e175b6de81d24",
+        "B": "1c42117a0a75c2a5028df029db6c29cd6198a7c15f02ba3b651b609db25da99c"
+      },
+      "replica_sha256": {
+        "A": "1c42117a0a75c2a5028df029db6c29cd6198a7c15f02ba3b651b609db25da99c",
+        "B": "1c42117a0a75c2a5028df029db6c29cd6198a7c15f02ba3b651b609db25da99c"
+      },
+      "restored_sha256": "1c42117a0a75c2a5028df029db6c29cd6198a7c15f02ba3b651b609db25da99c",
+      "serialized_bytes": 102570,
+      "serialized_format": "UTF-8 plain text",
+      "visible_text_bytes": 102570,
+      "submitted_marker_count": 20,
+      "retained_marker_count": 10,
+      "retained_edits_pct": 50,
+      "retained": [
+        "[[EDIT-505-B-01]]",
+        "[[EDIT-505-B-02]]",
+        "[[EDIT-505-B-03]]",
+        "[[EDIT-505-B-04]]",
+        "[[EDIT-505-B-05]]",
+        "[[EDIT-505-B-06]]",
+        "[[EDIT-505-B-07]]",
+        "[[EDIT-505-B-08]]",
+        "[[EDIT-505-B-09]]",
+        "[[EDIT-505-B-10]]"
+      ],
+      "missing": [
+        "[[EDIT-505-A-01]]",
+        "[[EDIT-505-A-02]]",
+        "[[EDIT-505-A-03]]",
+        "[[EDIT-505-A-04]]",
+        "[[EDIT-505-A-05]]",
+        "[[EDIT-505-A-06]]",
+        "[[EDIT-505-A-07]]",
+        "[[EDIT-505-A-08]]",
+        "[[EDIT-505-A-09]]",
+        "[[EDIT-505-A-10]]"
+      ],
+      "duplicated": [],
+      "sync": {
+        "winner": "B",
+        "receipts": [
+          {
+            "client": "A",
+            "receiptSequence": 1
+          },
+          {
+            "client": "B",
+            "receiptSequence": 2
+          }
+        ]
+      }
+    },
+    "yjs": {
+      "status": "passed",
+      "engine": "yjs",
+      "initial_sha256": "38680b76195dddf6cd59ca12254c8cc40aa8d176b63f3da7455aaca57df4d625",
+      "workload_sha256": "7717e9de7403d7eb9f09eafd6765ea2bb1aeb66e705e514a52d4a6616e933ccf",
+      "final_sha256": "7dfc26327a44694c0eb10f408e2eac1f51ac5654554847ad210129ceedf083b2",
+      "oracle_sha256": "7dfc26327a44694c0eb10f408e2eac1f51ac5654554847ad210129ceedf083b2",
+      "offline_sha256": {
+        "A": "3f1c1939a7dfdd16a9244f97aa246fe2569cd9ae29f2a73e382e175b6de81d24",
+        "B": "1c42117a0a75c2a5028df029db6c29cd6198a7c15f02ba3b651b609db25da99c"
+      },
+      "replica_sha256": {
+        "A": "7dfc26327a44694c0eb10f408e2eac1f51ac5654554847ad210129ceedf083b2",
+        "B": "7dfc26327a44694c0eb10f408e2eac1f51ac5654554847ad210129ceedf083b2"
+      },
+      "restored_sha256": "7dfc26327a44694c0eb10f408e2eac1f51ac5654554847ad210129ceedf083b2",
+      "serialized_bytes": 103340,
+      "serialized_format": "Yjs full document update V1",
+      "visible_text_bytes": 102740,
+      "submitted_marker_count": 20,
+      "retained_marker_count": 20,
+      "retained_edits_pct": 100,
+      "retained": [
+        "[[EDIT-505-A-01]]",
+        "[[EDIT-505-A-02]]",
+        "[[EDIT-505-A-03]]",
+        "[[EDIT-505-A-04]]",
+        "[[EDIT-505-A-05]]",
+        "[[EDIT-505-A-06]]",
+        "[[EDIT-505-A-07]]",
+        "[[EDIT-505-A-08]]",
+        "[[EDIT-505-A-09]]",
+        "[[EDIT-505-A-10]]",
+        "[[EDIT-505-B-01]]",
+        "[[EDIT-505-B-02]]",
+        "[[EDIT-505-B-03]]",
+        "[[EDIT-505-B-04]]",
+        "[[EDIT-505-B-05]]",
+        "[[EDIT-505-B-06]]",
+        "[[EDIT-505-B-07]]",
+        "[[EDIT-505-B-08]]",
+        "[[EDIT-505-B-09]]",
+        "[[EDIT-505-B-10]]"
+      ],
+      "missing": [],
+      "duplicated": [],
+      "sync": {
+        "replay_idempotent": true,
+        "client_ids": {
+          "server": 1834226942,
+          "A": 4122811266,
+          "B": 2871370933
+        }
+      }
+    }
+  },
+  "initial_bytes": 102400,
+  "initial_sha256": "38680b76195dddf6cd59ca12254c8cc40aa8d176b63f3da7455aaca57df4d625",
+  "workload_sha256": "7717e9de7403d7eb9f09eafd6765ea2bb1aeb66e705e514a52d4a6616e933ccf",
+  "edits": [
+    {
+      "client": "A",
+      "marker": "[[EDIT-505-A-01]]",
+      "offsetInSection": 606,
+      "baseIndex": 616
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-505-A-02]]",
+      "offsetInSection": 9540,
+      "baseIndex": 9550
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-505-A-03]]",
+      "offsetInSection": 12851,
+      "baseIndex": 12861
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-505-A-04]]",
+      "offsetInSection": 15693,
+      "baseIndex": 15703
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-505-A-05]]",
+      "offsetInSection": 22925,
+      "baseIndex": 22935
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-505-A-06]]",
+      "offsetInSection": 30464,
+      "baseIndex": 30474
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-505-A-07]]",
+      "offsetInSection": 31874,
+      "baseIndex": 31884
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-505-A-08]]",
+      "offsetInSection": 39647,
+      "baseIndex": 39657
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-505-A-09]]",
+      "offsetInSection": 44844,
+      "baseIndex": 44854
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-505-A-10]]",
+      "offsetInSection": 47377,
+      "baseIndex": 47387
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-505-B-01]]",
+      "offsetInSection": 4727,
+      "baseIndex": 55937
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-505-B-02]]",
+      "offsetInSection": 5453,
+      "baseIndex": 56663
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-505-B-03]]",
+      "offsetInSection": 15321,
+      "baseIndex": 66531
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-505-B-04]]",
+      "offsetInSection": 18632,
+      "baseIndex": 69842
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-505-B-05]]",
+      "offsetInSection": 20903,
+      "baseIndex": 72113
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-505-B-06]]",
+      "offsetInSection": 26402,
+      "baseIndex": 77612
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-505-B-07]]",
+      "offsetInSection": 34632,
+      "baseIndex": 85842
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-505-B-08]]",
+      "offsetInSection": 37293,
+      "baseIndex": 88503
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-505-B-09]]",
+      "offsetInSection": 45220,
+      "baseIndex": 96430
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-505-B-10]]",
+      "offsetInSection": 48976,
+      "baseIndex": 100186
+    }
+  ],
+  "expected_markers": [
+    "[[EDIT-505-A-01]]",
+    "[[EDIT-505-A-02]]",
+    "[[EDIT-505-A-03]]",
+    "[[EDIT-505-A-04]]",
+    "[[EDIT-505-A-05]]",
+    "[[EDIT-505-A-06]]",
+    "[[EDIT-505-A-07]]",
+    "[[EDIT-505-A-08]]",
+    "[[EDIT-505-A-09]]",
+    "[[EDIT-505-A-10]]",
+    "[[EDIT-505-B-01]]",
+    "[[EDIT-505-B-02]]",
+    "[[EDIT-505-B-03]]",
+    "[[EDIT-505-B-04]]",
+    "[[EDIT-505-B-05]]",
+    "[[EDIT-505-B-06]]",
+    "[[EDIT-505-B-07]]",
+    "[[EDIT-505-B-08]]",
+    "[[EDIT-505-B-09]]",
+    "[[EDIT-505-B-10]]"
+  ],
+  "status": "passed"
+}

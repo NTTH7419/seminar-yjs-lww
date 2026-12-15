@@ -1,0 +1,275 @@
+{
+  "id": "main-BA-303",
+  "scenario": "main",
+  "seed": 303,
+  "reconnect_order": [
+    "B",
+    "A"
+  ],
+  "engines": {
+    "lww": {
+      "status": "passed",
+      "engine": "lww",
+      "initial_sha256": "45ae69f91f6d466b39b7af965e0e023d203b05ce3886ef841138bf89820a501b",
+      "workload_sha256": "06bdc52bd4859dc1af3fc1a6c9c3d4f0e23ad0041ab3fa7377caba1bb4463d22",
+      "final_sha256": "b9078745f3a6446c188bfcb5f9151766a55b3bfd28c6551afe918f3b43a13dbf",
+      "oracle_sha256": "b9078745f3a6446c188bfcb5f9151766a55b3bfd28c6551afe918f3b43a13dbf",
+      "offline_sha256": {
+        "A": "b9078745f3a6446c188bfcb5f9151766a55b3bfd28c6551afe918f3b43a13dbf",
+        "B": "8ec4c4121f92d533f8b67992700bc9dea2f3d00e2a325c9993b90ebd3183b871"
+      },
+      "replica_sha256": {
+        "A": "b9078745f3a6446c188bfcb5f9151766a55b3bfd28c6551afe918f3b43a13dbf",
+        "B": "b9078745f3a6446c188bfcb5f9151766a55b3bfd28c6551afe918f3b43a13dbf"
+      },
+      "restored_sha256": "b9078745f3a6446c188bfcb5f9151766a55b3bfd28c6551afe918f3b43a13dbf",
+      "serialized_bytes": 10410,
+      "serialized_format": "UTF-8 plain text",
+      "visible_text_bytes": 10410,
+      "submitted_marker_count": 20,
+      "retained_marker_count": 10,
+      "retained_edits_pct": 50,
+      "retained": [
+        "[[EDIT-303-A-01]]",
+        "[[EDIT-303-A-02]]",
+        "[[EDIT-303-A-03]]",
+        "[[EDIT-303-A-04]]",
+        "[[EDIT-303-A-05]]",
+        "[[EDIT-303-A-06]]",
+        "[[EDIT-303-A-07]]",
+        "[[EDIT-303-A-08]]",
+        "[[EDIT-303-A-09]]",
+        "[[EDIT-303-A-10]]"
+      ],
+      "missing": [
+        "[[EDIT-303-B-01]]",
+        "[[EDIT-303-B-02]]",
+        "[[EDIT-303-B-03]]",
+        "[[EDIT-303-B-04]]",
+        "[[EDIT-303-B-05]]",
+        "[[EDIT-303-B-06]]",
+        "[[EDIT-303-B-07]]",
+        "[[EDIT-303-B-08]]",
+        "[[EDIT-303-B-09]]",
+        "[[EDIT-303-B-10]]"
+      ],
+      "duplicated": [],
+      "sync": {
+        "winner": "A",
+        "receipts": [
+          {
+            "client": "B",
+            "receiptSequence": 1
+          },
+          {
+            "client": "A",
+            "receiptSequence": 2
+          }
+        ]
+      }
+    },
+    "yjs": {
+      "status": "passed",
+      "engine": "yjs",
+      "initial_sha256": "45ae69f91f6d466b39b7af965e0e023d203b05ce3886ef841138bf89820a501b",
+      "workload_sha256": "06bdc52bd4859dc1af3fc1a6c9c3d4f0e23ad0041ab3fa7377caba1bb4463d22",
+      "final_sha256": "a7432e579bd14de03b38feca5689d051289fc6f89bd553ff767420d8188cf4d4",
+      "oracle_sha256": "a7432e579bd14de03b38feca5689d051289fc6f89bd553ff767420d8188cf4d4",
+      "offline_sha256": {
+        "A": "b9078745f3a6446c188bfcb5f9151766a55b3bfd28c6551afe918f3b43a13dbf",
+        "B": "8ec4c4121f92d533f8b67992700bc9dea2f3d00e2a325c9993b90ebd3183b871"
+      },
+      "replica_sha256": {
+        "A": "a7432e579bd14de03b38feca5689d051289fc6f89bd553ff767420d8188cf4d4",
+        "B": "a7432e579bd14de03b38feca5689d051289fc6f89bd553ff767420d8188cf4d4"
+      },
+      "restored_sha256": "a7432e579bd14de03b38feca5689d051289fc6f89bd553ff767420d8188cf4d4",
+      "serialized_bytes": 11130,
+      "serialized_format": "Yjs full document update V1",
+      "visible_text_bytes": 10580,
+      "submitted_marker_count": 20,
+      "retained_marker_count": 20,
+      "retained_edits_pct": 100,
+      "retained": [
+        "[[EDIT-303-A-01]]",
+        "[[EDIT-303-A-02]]",
+        "[[EDIT-303-A-03]]",
+        "[[EDIT-303-A-04]]",
+        "[[EDIT-303-A-05]]",
+        "[[EDIT-303-A-06]]",
+        "[[EDIT-303-A-07]]",
+        "[[EDIT-303-A-08]]",
+        "[[EDIT-303-A-09]]",
+        "[[EDIT-303-A-10]]",
+        "[[EDIT-303-B-01]]",
+        "[[EDIT-303-B-02]]",
+        "[[EDIT-303-B-03]]",
+        "[[EDIT-303-B-04]]",
+        "[[EDIT-303-B-05]]",
+        "[[EDIT-303-B-06]]",
+        "[[EDIT-303-B-07]]",
+        "[[EDIT-303-B-08]]",
+        "[[EDIT-303-B-09]]",
+        "[[EDIT-303-B-10]]"
+      ],
+      "missing": [],
+      "duplicated": [],
+      "sync": {
+        "replay_idempotent": true,
+        "client_ids": {
+          "server": 2271435387,
+          "A": 802849182,
+          "B": 1598335279
+        }
+      }
+    }
+  },
+  "initial_bytes": 10240,
+  "initial_sha256": "45ae69f91f6d466b39b7af965e0e023d203b05ce3886ef841138bf89820a501b",
+  "workload_sha256": "06bdc52bd4859dc1af3fc1a6c9c3d4f0e23ad0041ab3fa7377caba1bb4463d22",
+  "edits": [
+    {
+      "client": "A",
+      "marker": "[[EDIT-303-A-01]]",
+      "offsetInSection": 220,
+      "baseIndex": 230
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-303-A-02]]",
+      "offsetInSection": 833,
+      "baseIndex": 843
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-303-A-03]]",
+      "offsetInSection": 1203,
+      "baseIndex": 1213
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-303-A-04]]",
+      "offsetInSection": 1695,
+      "baseIndex": 1705
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-303-A-05]]",
+      "offsetInSection": 2221,
+      "baseIndex": 2231
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-303-A-06]]",
+      "offsetInSection": 2897,
+      "baseIndex": 2907
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-303-A-07]]",
+      "offsetInSection": 3438,
+      "baseIndex": 3448
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-303-A-08]]",
+      "offsetInSection": 4070,
+      "baseIndex": 4080
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-303-A-09]]",
+      "offsetInSection": 4170,
+      "baseIndex": 4180
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-303-A-10]]",
+      "offsetInSection": 4750,
+      "baseIndex": 4760
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-303-B-01]]",
+      "offsetInSection": 307,
+      "baseIndex": 5437
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-303-B-02]]",
+      "offsetInSection": 700,
+      "baseIndex": 5830
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-303-B-03]]",
+      "offsetInSection": 1265,
+      "baseIndex": 6395
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-303-B-04]]",
+      "offsetInSection": 2013,
+      "baseIndex": 7143
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-303-B-05]]",
+      "offsetInSection": 2540,
+      "baseIndex": 7670
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-303-B-06]]",
+      "offsetInSection": 2784,
+      "baseIndex": 7914
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-303-B-07]]",
+      "offsetInSection": 3388,
+      "baseIndex": 8518
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-303-B-08]]",
+      "offsetInSection": 4076,
+      "baseIndex": 9206
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-303-B-09]]",
+      "offsetInSection": 4322,
+      "baseIndex": 9452
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-303-B-10]]",
+      "offsetInSection": 5090,
+      "baseIndex": 10220
+    }
+  ],
+  "expected_markers": [
+    "[[EDIT-303-A-01]]",
+    "[[EDIT-303-A-02]]",
+    "[[EDIT-303-A-03]]",
+    "[[EDIT-303-A-04]]",
+    "[[EDIT-303-A-05]]",
+    "[[EDIT-303-A-06]]",
+    "[[EDIT-303-A-07]]",
+    "[[EDIT-303-A-08]]",
+    "[[EDIT-303-A-09]]",
+    "[[EDIT-303-A-10]]",
+    "[[EDIT-303-B-01]]",
+    "[[EDIT-303-B-02]]",
+    "[[EDIT-303-B-03]]",
+    "[[EDIT-303-B-04]]",
+    "[[EDIT-303-B-05]]",
+    "[[EDIT-303-B-06]]",
+    "[[EDIT-303-B-07]]",
+    "[[EDIT-303-B-08]]",
+    "[[EDIT-303-B-09]]",
+    "[[EDIT-303-B-10]]"
+  ],
+  "status": "passed"
+}

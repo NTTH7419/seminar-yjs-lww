@@ -1,0 +1,23 @@
+{
+  "source_commit": "9c5276d78c47768c7d1bfc8c1e83ff3f1f80ee64",
+  "checkout": "Fresh local clone of the Step 2 commit with git clone --no-local",
+  "clean_before_install": true,
+  "clean_before_measurement": true,
+  "date_local": "2026-12-16",
+  "timezone": "Asia/Saigon",
+  "npm_version": "11.16.0",
+  "commands_in_clone": [
+    "npm ci --fetch-retries=0 --fetch-timeout=15000 --cache .npm-cache",
+    "npm run measure:smoke",
+    "node src/measure.js --output results/official"
+  ],
+  "smoke_checks_passed": 4,
+  "smoke_checks_total": 4,
+  "verification": {
+    "raw_pairs_checked": 50,
+    "engine_observations_checked": 100,
+    "summary_statistics_checked": 60,
+    "measurement_files_copied_without_changes": 52,
+    "source_and_lockfile_hashes_verified": true
+  }
+}

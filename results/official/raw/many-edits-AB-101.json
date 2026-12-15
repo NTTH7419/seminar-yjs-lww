@@ -1,0 +1,995 @@
+{
+  "id": "many-edits-AB-101",
+  "scenario": "many-edits",
+  "seed": 101,
+  "reconnect_order": [
+    "A",
+    "B"
+  ],
+  "engines": {
+    "lww": {
+      "status": "passed",
+      "engine": "lww",
+      "initial_sha256": "e413a6d1f02780fce20bd152ed622e53bbc18daaa1e927dec5df3785f39786d4",
+      "workload_sha256": "c343e6672181cf5755df9191a855812534b0f9729897056bf56922690153d1db",
+      "final_sha256": "2c51265976a00aa25ddc878c9937cf00a7b3b702bc5c2a936572ee5c1f9cab52",
+      "oracle_sha256": "2c51265976a00aa25ddc878c9937cf00a7b3b702bc5c2a936572ee5c1f9cab52",
+      "offline_sha256": {
+        "A": "176c0a0282882e014fd3ca07ff4e90560fa5738095a07b43278a22785e7f196f",
+        "B": "2c51265976a00aa25ddc878c9937cf00a7b3b702bc5c2a936572ee5c1f9cab52"
+      },
+      "replica_sha256": {
+        "A": "2c51265976a00aa25ddc878c9937cf00a7b3b702bc5c2a936572ee5c1f9cab52",
+        "B": "2c51265976a00aa25ddc878c9937cf00a7b3b702bc5c2a936572ee5c1f9cab52"
+      },
+      "restored_sha256": "2c51265976a00aa25ddc878c9937cf00a7b3b702bc5c2a936572ee5c1f9cab52",
+      "serialized_bytes": 11090,
+      "serialized_format": "UTF-8 plain text",
+      "visible_text_bytes": 11090,
+      "submitted_marker_count": 100,
+      "retained_marker_count": 50,
+      "retained_edits_pct": 50,
+      "retained": [
+        "[[EDIT-101-B-01]]",
+        "[[EDIT-101-B-02]]",
+        "[[EDIT-101-B-03]]",
+        "[[EDIT-101-B-04]]",
+        "[[EDIT-101-B-05]]",
+        "[[EDIT-101-B-06]]",
+        "[[EDIT-101-B-07]]",
+        "[[EDIT-101-B-08]]",
+        "[[EDIT-101-B-09]]",
+        "[[EDIT-101-B-10]]",
+        "[[EDIT-101-B-11]]",
+        "[[EDIT-101-B-12]]",
+        "[[EDIT-101-B-13]]",
+        "[[EDIT-101-B-14]]",
+        "[[EDIT-101-B-15]]",
+        "[[EDIT-101-B-16]]",
+        "[[EDIT-101-B-17]]",
+        "[[EDIT-101-B-18]]",
+        "[[EDIT-101-B-19]]",
+        "[[EDIT-101-B-20]]",
+        "[[EDIT-101-B-21]]",
+        "[[EDIT-101-B-22]]",
+        "[[EDIT-101-B-23]]",
+        "[[EDIT-101-B-24]]",
+        "[[EDIT-101-B-25]]",
+        "[[EDIT-101-B-26]]",
+        "[[EDIT-101-B-27]]",
+        "[[EDIT-101-B-28]]",
+        "[[EDIT-101-B-29]]",
+        "[[EDIT-101-B-30]]",
+        "[[EDIT-101-B-31]]",
+        "[[EDIT-101-B-32]]",
+        "[[EDIT-101-B-33]]",
+        "[[EDIT-101-B-34]]",
+        "[[EDIT-101-B-35]]",
+        "[[EDIT-101-B-36]]",
+        "[[EDIT-101-B-37]]",
+        "[[EDIT-101-B-38]]",
+        "[[EDIT-101-B-39]]",
+        "[[EDIT-101-B-40]]",
+        "[[EDIT-101-B-41]]",
+        "[[EDIT-101-B-42]]",
+        "[[EDIT-101-B-43]]",
+        "[[EDIT-101-B-44]]",
+        "[[EDIT-101-B-45]]",
+        "[[EDIT-101-B-46]]",
+        "[[EDIT-101-B-47]]",
+        "[[EDIT-101-B-48]]",
+        "[[EDIT-101-B-49]]",
+        "[[EDIT-101-B-50]]"
+      ],
+      "missing": [
+        "[[EDIT-101-A-01]]",
+        "[[EDIT-101-A-02]]",
+        "[[EDIT-101-A-03]]",
+        "[[EDIT-101-A-04]]",
+        "[[EDIT-101-A-05]]",
+        "[[EDIT-101-A-06]]",
+        "[[EDIT-101-A-07]]",
+        "[[EDIT-101-A-08]]",
+        "[[EDIT-101-A-09]]",
+        "[[EDIT-101-A-10]]",
+        "[[EDIT-101-A-11]]",
+        "[[EDIT-101-A-12]]",
+        "[[EDIT-101-A-13]]",
+        "[[EDIT-101-A-14]]",
+        "[[EDIT-101-A-15]]",
+        "[[EDIT-101-A-16]]",
+        "[[EDIT-101-A-17]]",
+        "[[EDIT-101-A-18]]",
+        "[[EDIT-101-A-19]]",
+        "[[EDIT-101-A-20]]",
+        "[[EDIT-101-A-21]]",
+        "[[EDIT-101-A-22]]",
+        "[[EDIT-101-A-23]]",
+        "[[EDIT-101-A-24]]",
+        "[[EDIT-101-A-25]]",
+        "[[EDIT-101-A-26]]",
+        "[[EDIT-101-A-27]]",
+        "[[EDIT-101-A-28]]",
+        "[[EDIT-101-A-29]]",
+        "[[EDIT-101-A-30]]",
+        "[[EDIT-101-A-31]]",
+        "[[EDIT-101-A-32]]",
+        "[[EDIT-101-A-33]]",
+        "[[EDIT-101-A-34]]",
+        "[[EDIT-101-A-35]]",
+        "[[EDIT-101-A-36]]",
+        "[[EDIT-101-A-37]]",
+        "[[EDIT-101-A-38]]",
+        "[[EDIT-101-A-39]]",
+        "[[EDIT-101-A-40]]",
+        "[[EDIT-101-A-41]]",
+        "[[EDIT-101-A-42]]",
+        "[[EDIT-101-A-43]]",
+        "[[EDIT-101-A-44]]",
+        "[[EDIT-101-A-45]]",
+        "[[EDIT-101-A-46]]",
+        "[[EDIT-101-A-47]]",
+        "[[EDIT-101-A-48]]",
+        "[[EDIT-101-A-49]]",
+        "[[EDIT-101-A-50]]"
+      ],
+      "duplicated": [],
+      "sync": {
+        "winner": "B",
+        "receipts": [
+          {
+            "client": "A",
+            "receiptSequence": 1
+          },
+          {
+            "client": "B",
+            "receiptSequence": 2
+          }
+        ]
+      }
+    },
+    "yjs": {
+      "status": "passed",
+      "engine": "yjs",
+      "initial_sha256": "e413a6d1f02780fce20bd152ed622e53bbc18daaa1e927dec5df3785f39786d4",
+      "workload_sha256": "c343e6672181cf5755df9191a855812534b0f9729897056bf56922690153d1db",
+      "final_sha256": "e2a87659ef9e395cdcd12ce505dd226c8db4fdaa0651f71f446009ec4f44f3f4",
+      "oracle_sha256": "e2a87659ef9e395cdcd12ce505dd226c8db4fdaa0651f71f446009ec4f44f3f4",
+      "offline_sha256": {
+        "A": "176c0a0282882e014fd3ca07ff4e90560fa5738095a07b43278a22785e7f196f",
+        "B": "2c51265976a00aa25ddc878c9937cf00a7b3b702bc5c2a936572ee5c1f9cab52"
+      },
+      "replica_sha256": {
+        "A": "e2a87659ef9e395cdcd12ce505dd226c8db4fdaa0651f71f446009ec4f44f3f4",
+        "B": "e2a87659ef9e395cdcd12ce505dd226c8db4fdaa0651f71f446009ec4f44f3f4"
+      },
+      "restored_sha256": "e2a87659ef9e395cdcd12ce505dd226c8db4fdaa0651f71f446009ec4f44f3f4",
+      "serialized_bytes": 14499,
+      "serialized_format": "Yjs full document update V1",
+      "visible_text_bytes": 11940,
+      "submitted_marker_count": 100,
+      "retained_marker_count": 100,
+      "retained_edits_pct": 100,
+      "retained": [
+        "[[EDIT-101-A-01]]",
+        "[[EDIT-101-A-02]]",
+        "[[EDIT-101-A-03]]",
+        "[[EDIT-101-A-04]]",
+        "[[EDIT-101-A-05]]",
+        "[[EDIT-101-A-06]]",
+        "[[EDIT-101-A-07]]",
+        "[[EDIT-101-A-08]]",
+        "[[EDIT-101-A-09]]",
+        "[[EDIT-101-A-10]]",
+        "[[EDIT-101-A-11]]",
+        "[[EDIT-101-A-12]]",
+        "[[EDIT-101-A-13]]",
+        "[[EDIT-101-A-14]]",
+        "[[EDIT-101-A-15]]",
+        "[[EDIT-101-A-16]]",
+        "[[EDIT-101-A-17]]",
+        "[[EDIT-101-A-18]]",
+        "[[EDIT-101-A-19]]",
+        "[[EDIT-101-A-20]]",
+        "[[EDIT-101-A-21]]",
+        "[[EDIT-101-A-22]]",
+        "[[EDIT-101-A-23]]",
+        "[[EDIT-101-A-24]]",
+        "[[EDIT-101-A-25]]",
+        "[[EDIT-101-A-26]]",
+        "[[EDIT-101-A-27]]",
+        "[[EDIT-101-A-28]]",
+        "[[EDIT-101-A-29]]",
+        "[[EDIT-101-A-30]]",
+        "[[EDIT-101-A-31]]",
+        "[[EDIT-101-A-32]]",
+        "[[EDIT-101-A-33]]",
+        "[[EDIT-101-A-34]]",
+        "[[EDIT-101-A-35]]",
+        "[[EDIT-101-A-36]]",
+        "[[EDIT-101-A-37]]",
+        "[[EDIT-101-A-38]]",
+        "[[EDIT-101-A-39]]",
+        "[[EDIT-101-A-40]]",
+        "[[EDIT-101-A-41]]",
+        "[[EDIT-101-A-42]]",
+        "[[EDIT-101-A-43]]",
+        "[[EDIT-101-A-44]]",
+        "[[EDIT-101-A-45]]",
+        "[[EDIT-101-A-46]]",
+        "[[EDIT-101-A-47]]",
+        "[[EDIT-101-A-48]]",
+        "[[EDIT-101-A-49]]",
+        "[[EDIT-101-A-50]]",
+        "[[EDIT-101-B-01]]",
+        "[[EDIT-101-B-02]]",
+        "[[EDIT-101-B-03]]",
+        "[[EDIT-101-B-04]]",
+        "[[EDIT-101-B-05]]",
+        "[[EDIT-101-B-06]]",
+        "[[EDIT-101-B-07]]",
+        "[[EDIT-101-B-08]]",
+        "[[EDIT-101-B-09]]",
+        "[[EDIT-101-B-10]]",
+        "[[EDIT-101-B-11]]",
+        "[[EDIT-101-B-12]]",
+        "[[EDIT-101-B-13]]",
+        "[[EDIT-101-B-14]]",
+        "[[EDIT-101-B-15]]",
+        "[[EDIT-101-B-16]]",
+        "[[EDIT-101-B-17]]",
+        "[[EDIT-101-B-18]]",
+        "[[EDIT-101-B-19]]",
+        "[[EDIT-101-B-20]]",
+        "[[EDIT-101-B-21]]",
+        "[[EDIT-101-B-22]]",
+        "[[EDIT-101-B-23]]",
+        "[[EDIT-101-B-24]]",
+        "[[EDIT-101-B-25]]",
+        "[[EDIT-101-B-26]]",
+        "[[EDIT-101-B-27]]",
+        "[[EDIT-101-B-28]]",
+        "[[EDIT-101-B-29]]",
+        "[[EDIT-101-B-30]]",
+        "[[EDIT-101-B-31]]",
+        "[[EDIT-101-B-32]]",
+        "[[EDIT-101-B-33]]",
+        "[[EDIT-101-B-34]]",
+        "[[EDIT-101-B-35]]",
+        "[[EDIT-101-B-36]]",
+        "[[EDIT-101-B-37]]",
+        "[[EDIT-101-B-38]]",
+        "[[EDIT-101-B-39]]",
+        "[[EDIT-101-B-40]]",
+        "[[EDIT-101-B-41]]",
+        "[[EDIT-101-B-42]]",
+        "[[EDIT-101-B-43]]",
+        "[[EDIT-101-B-44]]",
+        "[[EDIT-101-B-45]]",
+        "[[EDIT-101-B-46]]",
+        "[[EDIT-101-B-47]]",
+        "[[EDIT-101-B-48]]",
+        "[[EDIT-101-B-49]]",
+        "[[EDIT-101-B-50]]"
+      ],
+      "missing": [],
+      "duplicated": [],
+      "sync": {
+        "replay_idempotent": true,
+        "client_ids": {
+          "server": 1796939164,
+          "A": 2486238030,
+          "B": 2270866462
+        }
+      }
+    }
+  },
+  "initial_bytes": 10240,
+  "initial_sha256": "e413a6d1f02780fce20bd152ed622e53bbc18daaa1e927dec5df3785f39786d4",
+  "workload_sha256": "c343e6672181cf5755df9191a855812534b0f9729897056bf56922690153d1db",
+  "edits": [
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-01]]",
+      "offsetInSection": 81,
+      "baseIndex": 91
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-02]]",
+      "offsetInSection": 156,
+      "baseIndex": 166
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-03]]",
+      "offsetInSection": 300,
+      "baseIndex": 310
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-04]]",
+      "offsetInSection": 381,
+      "baseIndex": 391
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-05]]",
+      "offsetInSection": 454,
+      "baseIndex": 464
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-06]]",
+      "offsetInSection": 611,
+      "baseIndex": 621
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-07]]",
+      "offsetInSection": 676,
+      "baseIndex": 686
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-08]]",
+      "offsetInSection": 765,
+      "baseIndex": 775
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-09]]",
+      "offsetInSection": 896,
+      "baseIndex": 906
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-10]]",
+      "offsetInSection": 1000,
+      "baseIndex": 1010
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-11]]",
+      "offsetInSection": 1064,
+      "baseIndex": 1074
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-12]]",
+      "offsetInSection": 1157,
+      "baseIndex": 1167
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-13]]",
+      "offsetInSection": 1245,
+      "baseIndex": 1255
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-14]]",
+      "offsetInSection": 1375,
+      "baseIndex": 1385
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-15]]",
+      "offsetInSection": 1476,
+      "baseIndex": 1486
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-16]]",
+      "offsetInSection": 1539,
+      "baseIndex": 1549
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-17]]",
+      "offsetInSection": 1663,
+      "baseIndex": 1673
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-18]]",
+      "offsetInSection": 1764,
+      "baseIndex": 1774
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-19]]",
+      "offsetInSection": 1915,
+      "baseIndex": 1925
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-20]]",
+      "offsetInSection": 2039,
+      "baseIndex": 2049
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-21]]",
+      "offsetInSection": 2085,
+      "baseIndex": 2095
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-22]]",
+      "offsetInSection": 2153,
+      "baseIndex": 2163
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-23]]",
+      "offsetInSection": 2333,
+      "baseIndex": 2343
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-24]]",
+      "offsetInSection": 2411,
+      "baseIndex": 2421
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-25]]",
+      "offsetInSection": 2540,
+      "baseIndex": 2550
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-26]]",
+      "offsetInSection": 2572,
+      "baseIndex": 2582
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-27]]",
+      "offsetInSection": 2751,
+      "baseIndex": 2761
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-28]]",
+      "offsetInSection": 2790,
+      "baseIndex": 2800
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-29]]",
+      "offsetInSection": 2929,
+      "baseIndex": 2939
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-30]]",
+      "offsetInSection": 2982,
+      "baseIndex": 2992
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-31]]",
+      "offsetInSection": 3091,
+      "baseIndex": 3101
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-32]]",
+      "offsetInSection": 3235,
+      "baseIndex": 3245
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-33]]",
+      "offsetInSection": 3282,
+      "baseIndex": 3292
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-34]]",
+      "offsetInSection": 3435,
+      "baseIndex": 3445
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-35]]",
+      "offsetInSection": 3522,
+      "baseIndex": 3532
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-36]]",
+      "offsetInSection": 3619,
+      "baseIndex": 3629
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-37]]",
+      "offsetInSection": 3759,
+      "baseIndex": 3769
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-38]]",
+      "offsetInSection": 3845,
+      "baseIndex": 3855
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-39]]",
+      "offsetInSection": 3925,
+      "baseIndex": 3935
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-40]]",
+      "offsetInSection": 4069,
+      "baseIndex": 4079
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-41]]",
+      "offsetInSection": 4158,
+      "baseIndex": 4168
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-42]]",
+      "offsetInSection": 4198,
+      "baseIndex": 4208
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-43]]",
+      "offsetInSection": 4314,
+      "baseIndex": 4324
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-44]]",
+      "offsetInSection": 4434,
+      "baseIndex": 4444
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-45]]",
+      "offsetInSection": 4543,
+      "baseIndex": 4553
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-46]]",
+      "offsetInSection": 4601,
+      "baseIndex": 4611
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-47]]",
+      "offsetInSection": 4697,
+      "baseIndex": 4707
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-48]]",
+      "offsetInSection": 4842,
+      "baseIndex": 4852
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-49]]",
+      "offsetInSection": 4912,
+      "baseIndex": 4922
+    },
+    {
+      "client": "A",
+      "marker": "[[EDIT-101-A-50]]",
+      "offsetInSection": 5017,
+      "baseIndex": 5027
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-01]]",
+      "offsetInSection": 33,
+      "baseIndex": 5163
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-02]]",
+      "offsetInSection": 185,
+      "baseIndex": 5315
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-03]]",
+      "offsetInSection": 259,
+      "baseIndex": 5389
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-04]]",
+      "offsetInSection": 362,
+      "baseIndex": 5492
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-05]]",
+      "offsetInSection": 429,
+      "baseIndex": 5559
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-06]]",
+      "offsetInSection": 516,
+      "baseIndex": 5646
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-07]]",
+      "offsetInSection": 697,
+      "baseIndex": 5827
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-08]]",
+      "offsetInSection": 763,
+      "baseIndex": 5893
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-09]]",
+      "offsetInSection": 901,
+      "baseIndex": 6031
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-10]]",
+      "offsetInSection": 984,
+      "baseIndex": 6114
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-11]]",
+      "offsetInSection": 1068,
+      "baseIndex": 6198
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-12]]",
+      "offsetInSection": 1180,
+      "baseIndex": 6310
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-13]]",
+      "offsetInSection": 1266,
+      "baseIndex": 6396
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-14]]",
+      "offsetInSection": 1415,
+      "baseIndex": 6545
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-15]]",
+      "offsetInSection": 1440,
+      "baseIndex": 6570
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-16]]",
+      "offsetInSection": 1562,
+      "baseIndex": 6692
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-17]]",
+      "offsetInSection": 1655,
+      "baseIndex": 6785
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-18]]",
+      "offsetInSection": 1810,
+      "baseIndex": 6940
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-19]]",
+      "offsetInSection": 1853,
+      "baseIndex": 6983
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-20]]",
+      "offsetInSection": 1982,
+      "baseIndex": 7112
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-21]]",
+      "offsetInSection": 2060,
+      "baseIndex": 7190
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-22]]",
+      "offsetInSection": 2148,
+      "baseIndex": 7278
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-23]]",
+      "offsetInSection": 2295,
+      "baseIndex": 7425
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-24]]",
+      "offsetInSection": 2367,
+      "baseIndex": 7497
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-25]]",
+      "offsetInSection": 2455,
+      "baseIndex": 7585
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-26]]",
+      "offsetInSection": 2589,
+      "baseIndex": 7719
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-27]]",
+      "offsetInSection": 2702,
+      "baseIndex": 7832
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-28]]",
+      "offsetInSection": 2831,
+      "baseIndex": 7961
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-29]]",
+      "offsetInSection": 2956,
+      "baseIndex": 8086
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-30]]",
+      "offsetInSection": 3012,
+      "baseIndex": 8142
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-31]]",
+      "offsetInSection": 3120,
+      "baseIndex": 8250
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-32]]",
+      "offsetInSection": 3257,
+      "baseIndex": 8387
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-33]]",
+      "offsetInSection": 3298,
+      "baseIndex": 8428
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-34]]",
+      "offsetInSection": 3462,
+      "baseIndex": 8592
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-35]]",
+      "offsetInSection": 3557,
+      "baseIndex": 8687
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-36]]",
+      "offsetInSection": 3611,
+      "baseIndex": 8741
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-37]]",
+      "offsetInSection": 3674,
+      "baseIndex": 8804
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-38]]",
+      "offsetInSection": 3863,
+      "baseIndex": 8993
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-39]]",
+      "offsetInSection": 3936,
+      "baseIndex": 9066
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-40]]",
+      "offsetInSection": 4066,
+      "baseIndex": 9196
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-41]]",
+      "offsetInSection": 4131,
+      "baseIndex": 9261
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-42]]",
+      "offsetInSection": 4228,
+      "baseIndex": 9358
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-43]]",
+      "offsetInSection": 4314,
+      "baseIndex": 9444
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-44]]",
+      "offsetInSection": 4460,
+      "baseIndex": 9590
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-45]]",
+      "offsetInSection": 4520,
+      "baseIndex": 9650
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-46]]",
+      "offsetInSection": 4685,
+      "baseIndex": 9815
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-47]]",
+      "offsetInSection": 4728,
+      "baseIndex": 9858
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-48]]",
+      "offsetInSection": 4852,
+      "baseIndex": 9982
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-49]]",
+      "offsetInSection": 4983,
+      "baseIndex": 10113
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-101-B-50]]",
+      "offsetInSection": 5078,
+      "baseIndex": 10208
+    }
+  ],
+  "expected_markers": [
+    "[[EDIT-101-A-01]]",
+    "[[EDIT-101-A-02]]",
+    "[[EDIT-101-A-03]]",
+    "[[EDIT-101-A-04]]",
+    "[[EDIT-101-A-05]]",
+    "[[EDIT-101-A-06]]",
+    "[[EDIT-101-A-07]]",
+    "[[EDIT-101-A-08]]",
+    "[[EDIT-101-A-09]]",
+    "[[EDIT-101-A-10]]",
+    "[[EDIT-101-A-11]]",
+    "[[EDIT-101-A-12]]",
+    "[[EDIT-101-A-13]]",
+    "[[EDIT-101-A-14]]",
+    "[[EDIT-101-A-15]]",
+    "[[EDIT-101-A-16]]",
+    "[[EDIT-101-A-17]]",
+    "[[EDIT-101-A-18]]",
+    "[[EDIT-101-A-19]]",
+    "[[EDIT-101-A-20]]",
+    "[[EDIT-101-A-21]]",
+    "[[EDIT-101-A-22]]",
+    "[[EDIT-101-A-23]]",
+    "[[EDIT-101-A-24]]",
+    "[[EDIT-101-A-25]]",
+    "[[EDIT-101-A-26]]",
+    "[[EDIT-101-A-27]]",
+    "[[EDIT-101-A-28]]",
+    "[[EDIT-101-A-29]]",
+    "[[EDIT-101-A-30]]",
+    "[[EDIT-101-A-31]]",
+    "[[EDIT-101-A-32]]",
+    "[[EDIT-101-A-33]]",
+    "[[EDIT-101-A-34]]",
+    "[[EDIT-101-A-35]]",
+    "[[EDIT-101-A-36]]",
+    "[[EDIT-101-A-37]]",
+    "[[EDIT-101-A-38]]",
+    "[[EDIT-101-A-39]]",
+    "[[EDIT-101-A-40]]",
+    "[[EDIT-101-A-41]]",
+    "[[EDIT-101-A-42]]",
+    "[[EDIT-101-A-43]]",
+    "[[EDIT-101-A-44]]",
+    "[[EDIT-101-A-45]]",
+    "[[EDIT-101-A-46]]",
+    "[[EDIT-101-A-47]]",
+    "[[EDIT-101-A-48]]",
+    "[[EDIT-101-A-49]]",
+    "[[EDIT-101-A-50]]",
+    "[[EDIT-101-B-01]]",
+    "[[EDIT-101-B-02]]",
+    "[[EDIT-101-B-03]]",
+    "[[EDIT-101-B-04]]",
+    "[[EDIT-101-B-05]]",
+    "[[EDIT-101-B-06]]",
+    "[[EDIT-101-B-07]]",
+    "[[EDIT-101-B-08]]",
+    "[[EDIT-101-B-09]]",
+    "[[EDIT-101-B-10]]",
+    "[[EDIT-101-B-11]]",
+    "[[EDIT-101-B-12]]",
+    "[[EDIT-101-B-13]]",
+    "[[EDIT-101-B-14]]",
+    "[[EDIT-101-B-15]]",
+    "[[EDIT-101-B-16]]",
+    "[[EDIT-101-B-17]]",
+    "[[EDIT-101-B-18]]",
+    "[[EDIT-101-B-19]]",
+    "[[EDIT-101-B-20]]",
+    "[[EDIT-101-B-21]]",
+    "[[EDIT-101-B-22]]",
+    "[[EDIT-101-B-23]]",
+    "[[EDIT-101-B-24]]",
+    "[[EDIT-101-B-25]]",
+    "[[EDIT-101-B-26]]",
+    "[[EDIT-101-B-27]]",
+    "[[EDIT-101-B-28]]",
+    "[[EDIT-101-B-29]]",
+    "[[EDIT-101-B-30]]",
+    "[[EDIT-101-B-31]]",
+    "[[EDIT-101-B-32]]",
+    "[[EDIT-101-B-33]]",
+    "[[EDIT-101-B-34]]",
+    "[[EDIT-101-B-35]]",
+    "[[EDIT-101-B-36]]",
+    "[[EDIT-101-B-37]]",
+    "[[EDIT-101-B-38]]",
+    "[[EDIT-101-B-39]]",
+    "[[EDIT-101-B-40]]",
+    "[[EDIT-101-B-41]]",
+    "[[EDIT-101-B-42]]",
+    "[[EDIT-101-B-43]]",
+    "[[EDIT-101-B-44]]",
+    "[[EDIT-101-B-45]]",
+    "[[EDIT-101-B-46]]",
+    "[[EDIT-101-B-47]]",
+    "[[EDIT-101-B-48]]",
+    "[[EDIT-101-B-49]]",
+    "[[EDIT-101-B-50]]"
+  ],
+  "status": "passed"
+}

@@ -32,7 +32,7 @@ node src/measure.js --summarize "results/batch-..."
 
 To create a batch at an explicit path, use `node src/measure.js --output results/my-run`. The destination must be new. These direct Node commands also work in PowerShell.
 
-`results/official/` is reserved for the batch or batches cited in the submitted report and slides, including their raw logs. You can reproduce the measurement by running `npm run measure` after installing the dependencies.
+The [official summary](results/official/summary.json), [raw logs](results/official/raw/) and [provenance record](results/official/provenance.json) support the reported results. Rebuild that console summary with `node src/measure.js --summarize results/official`. Run `npm run measure` after installing the dependencies to produce your own batch.
 
 ## What the metrics mean
 

@@ -1,0 +1,113 @@
+{
+  "id": "few-edits-BA-404",
+  "scenario": "few-edits",
+  "seed": 404,
+  "reconnect_order": [
+    "B",
+    "A"
+  ],
+  "engines": {
+    "lww": {
+      "status": "passed",
+      "engine": "lww",
+      "initial_sha256": "8829bf0a09e3dfe3024f2230b6d2fe45bf172315392b49bd38f730d70b11cce2",
+      "workload_sha256": "5fc4048b70cbea082f02f5bfe3693de28ae66471f8d5c26fd620772e23b02790",
+      "final_sha256": "01913f1f64c6cedc4b256d86917546b24f9d3c806c1edbdf84bc14d5c267ca99",
+      "oracle_sha256": "01913f1f64c6cedc4b256d86917546b24f9d3c806c1edbdf84bc14d5c267ca99",
+      "offline_sha256": {
+        "A": "01913f1f64c6cedc4b256d86917546b24f9d3c806c1edbdf84bc14d5c267ca99",
+        "B": "45a3e5272f11a6183faa15ebb06fc6407e6aa671f1fdec187b291ca263f9337b"
+      },
+      "replica_sha256": {
+        "A": "01913f1f64c6cedc4b256d86917546b24f9d3c806c1edbdf84bc14d5c267ca99",
+        "B": "01913f1f64c6cedc4b256d86917546b24f9d3c806c1edbdf84bc14d5c267ca99"
+      },
+      "restored_sha256": "01913f1f64c6cedc4b256d86917546b24f9d3c806c1edbdf84bc14d5c267ca99",
+      "serialized_bytes": 10257,
+      "serialized_format": "UTF-8 plain text",
+      "visible_text_bytes": 10257,
+      "submitted_marker_count": 2,
+      "retained_marker_count": 1,
+      "retained_edits_pct": 50,
+      "retained": [
+        "[[EDIT-404-A-01]]"
+      ],
+      "missing": [
+        "[[EDIT-404-B-01]]"
+      ],
+      "duplicated": [],
+      "sync": {
+        "winner": "A",
+        "receipts": [
+          {
+            "client": "B",
+            "receiptSequence": 1
+          },
+          {
+            "client": "A",
+            "receiptSequence": 2
+          }
+        ]
+      }
+    },
+    "yjs": {
+      "status": "passed",
+      "engine": "yjs",
+      "initial_sha256": "8829bf0a09e3dfe3024f2230b6d2fe45bf172315392b49bd38f730d70b11cce2",
+      "workload_sha256": "5fc4048b70cbea082f02f5bfe3693de28ae66471f8d5c26fd620772e23b02790",
+      "final_sha256": "e7bc59d0a213665757ca5bb9b9a4f69304119ff069a6534c33ca0c2882dad9ab",
+      "oracle_sha256": "e7bc59d0a213665757ca5bb9b9a4f69304119ff069a6534c33ca0c2882dad9ab",
+      "offline_sha256": {
+        "A": "01913f1f64c6cedc4b256d86917546b24f9d3c806c1edbdf84bc14d5c267ca99",
+        "B": "45a3e5272f11a6183faa15ebb06fc6407e6aa671f1fdec187b291ca263f9337b"
+      },
+      "replica_sha256": {
+        "A": "e7bc59d0a213665757ca5bb9b9a4f69304119ff069a6534c33ca0c2882dad9ab",
+        "B": "e7bc59d0a213665757ca5bb9b9a4f69304119ff069a6534c33ca0c2882dad9ab"
+      },
+      "restored_sha256": "e7bc59d0a213665757ca5bb9b9a4f69304119ff069a6534c33ca0c2882dad9ab",
+      "serialized_bytes": 10351,
+      "serialized_format": "Yjs full document update V1",
+      "visible_text_bytes": 10274,
+      "submitted_marker_count": 2,
+      "retained_marker_count": 2,
+      "retained_edits_pct": 100,
+      "retained": [
+        "[[EDIT-404-A-01]]",
+        "[[EDIT-404-B-01]]"
+      ],
+      "missing": [],
+      "duplicated": [],
+      "sync": {
+        "replay_idempotent": true,
+        "client_ids": {
+          "server": 249540776,
+          "A": 3866205253,
+          "B": 2943971803
+        }
+      }
+    }
+  },
+  "initial_bytes": 10240,
+  "initial_sha256": "8829bf0a09e3dfe3024f2230b6d2fe45bf172315392b49bd38f730d70b11cce2",
+  "workload_sha256": "5fc4048b70cbea082f02f5bfe3693de28ae66471f8d5c26fd620772e23b02790",
+  "edits": [
+    {
+      "client": "A",
+      "marker": "[[EDIT-404-A-01]]",
+      "offsetInSection": 1265,
+      "baseIndex": 1275
+    },
+    {
+      "client": "B",
+      "marker": "[[EDIT-404-B-01]]",
+      "offsetInSection": 3505,
+      "baseIndex": 8635
+    }
+  ],
+  "expected_markers": [
+    "[[EDIT-404-A-01]]",
+    "[[EDIT-404-B-01]]"
+  ],
+  "status": "passed"
+}

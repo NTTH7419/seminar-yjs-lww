@@ -1,0 +1,487 @@
+{
+  "schema_version": 1,
+  "batch": "official",
+  "paired_runs": 50,
+  "rows": [
+    {
+      "scenario": "main",
+      "reconnect_order": [
+        "A",
+        "B"
+      ],
+      "engine": "lww",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 50,
+        "min": 50,
+        "max": 50
+      },
+      "serialized_bytes": {
+        "median": 10410,
+        "min": 10410,
+        "max": 10410
+      },
+      "visible_text_bytes": {
+        "median": 10410,
+        "min": 10410,
+        "max": 10410
+      }
+    },
+    {
+      "scenario": "main",
+      "reconnect_order": [
+        "A",
+        "B"
+      ],
+      "engine": "yjs",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "serialized_bytes": {
+        "median": 11129,
+        "min": 11071,
+        "max": 11130
+      },
+      "visible_text_bytes": {
+        "median": 10580,
+        "min": 10580,
+        "max": 10580
+      }
+    },
+    {
+      "scenario": "main",
+      "reconnect_order": [
+        "B",
+        "A"
+      ],
+      "engine": "lww",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 50,
+        "min": 50,
+        "max": 50
+      },
+      "serialized_bytes": {
+        "median": 10410,
+        "min": 10410,
+        "max": 10410
+      },
+      "visible_text_bytes": {
+        "median": 10410,
+        "min": 10410,
+        "max": 10410
+      }
+    },
+    {
+      "scenario": "main",
+      "reconnect_order": [
+        "B",
+        "A"
+      ],
+      "engine": "yjs",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "serialized_bytes": {
+        "median": 11131,
+        "min": 11127,
+        "max": 11132
+      },
+      "visible_text_bytes": {
+        "median": 10580,
+        "min": 10580,
+        "max": 10580
+      }
+    },
+    {
+      "scenario": "small-note",
+      "reconnect_order": [
+        "A",
+        "B"
+      ],
+      "engine": "lww",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 50,
+        "min": 50,
+        "max": 50
+      },
+      "serialized_bytes": {
+        "median": 1194,
+        "min": 1194,
+        "max": 1194
+      },
+      "visible_text_bytes": {
+        "median": 1194,
+        "min": 1194,
+        "max": 1194
+      }
+    },
+    {
+      "scenario": "small-note",
+      "reconnect_order": [
+        "A",
+        "B"
+      ],
+      "engine": "yjs",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "serialized_bytes": {
+        "median": 1889,
+        "min": 1889,
+        "max": 1889
+      },
+      "visible_text_bytes": {
+        "median": 1364,
+        "min": 1364,
+        "max": 1364
+      }
+    },
+    {
+      "scenario": "small-note",
+      "reconnect_order": [
+        "B",
+        "A"
+      ],
+      "engine": "lww",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 50,
+        "min": 50,
+        "max": 50
+      },
+      "serialized_bytes": {
+        "median": 1194,
+        "min": 1194,
+        "max": 1194
+      },
+      "visible_text_bytes": {
+        "median": 1194,
+        "min": 1194,
+        "max": 1194
+      }
+    },
+    {
+      "scenario": "small-note",
+      "reconnect_order": [
+        "B",
+        "A"
+      ],
+      "engine": "yjs",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "serialized_bytes": {
+        "median": 1889,
+        "min": 1888,
+        "max": 1889
+      },
+      "visible_text_bytes": {
+        "median": 1364,
+        "min": 1364,
+        "max": 1364
+      }
+    },
+    {
+      "scenario": "large-note",
+      "reconnect_order": [
+        "A",
+        "B"
+      ],
+      "engine": "lww",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 50,
+        "min": 50,
+        "max": 50
+      },
+      "serialized_bytes": {
+        "median": 102570,
+        "min": 102570,
+        "max": 102570
+      },
+      "visible_text_bytes": {
+        "median": 102570,
+        "min": 102570,
+        "max": 102570
+      }
+    },
+    {
+      "scenario": "large-note",
+      "reconnect_order": [
+        "A",
+        "B"
+      ],
+      "engine": "yjs",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "serialized_bytes": {
+        "median": 103340,
+        "min": 103336,
+        "max": 103343
+      },
+      "visible_text_bytes": {
+        "median": 102740,
+        "min": 102740,
+        "max": 102740
+      }
+    },
+    {
+      "scenario": "large-note",
+      "reconnect_order": [
+        "B",
+        "A"
+      ],
+      "engine": "lww",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 50,
+        "min": 50,
+        "max": 50
+      },
+      "serialized_bytes": {
+        "median": 102570,
+        "min": 102570,
+        "max": 102570
+      },
+      "visible_text_bytes": {
+        "median": 102570,
+        "min": 102570,
+        "max": 102570
+      }
+    },
+    {
+      "scenario": "large-note",
+      "reconnect_order": [
+        "B",
+        "A"
+      ],
+      "engine": "yjs",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "serialized_bytes": {
+        "median": 103340,
+        "min": 103336,
+        "max": 103343
+      },
+      "visible_text_bytes": {
+        "median": 102740,
+        "min": 102740,
+        "max": 102740
+      }
+    },
+    {
+      "scenario": "few-edits",
+      "reconnect_order": [
+        "A",
+        "B"
+      ],
+      "engine": "lww",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 50,
+        "min": 50,
+        "max": 50
+      },
+      "serialized_bytes": {
+        "median": 10257,
+        "min": 10257,
+        "max": 10257
+      },
+      "visible_text_bytes": {
+        "median": 10257,
+        "min": 10257,
+        "max": 10257
+      }
+    },
+    {
+      "scenario": "few-edits",
+      "reconnect_order": [
+        "A",
+        "B"
+      ],
+      "engine": "yjs",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "serialized_bytes": {
+        "median": 10358,
+        "min": 10357,
+        "max": 10358
+      },
+      "visible_text_bytes": {
+        "median": 10274,
+        "min": 10274,
+        "max": 10274
+      }
+    },
+    {
+      "scenario": "few-edits",
+      "reconnect_order": [
+        "B",
+        "A"
+      ],
+      "engine": "lww",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 50,
+        "min": 50,
+        "max": 50
+      },
+      "serialized_bytes": {
+        "median": 10257,
+        "min": 10257,
+        "max": 10257
+      },
+      "visible_text_bytes": {
+        "median": 10257,
+        "min": 10257,
+        "max": 10257
+      }
+    },
+    {
+      "scenario": "few-edits",
+      "reconnect_order": [
+        "B",
+        "A"
+      ],
+      "engine": "yjs",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "serialized_bytes": {
+        "median": 10358,
+        "min": 10351,
+        "max": 10358
+      },
+      "visible_text_bytes": {
+        "median": 10274,
+        "min": 10274,
+        "max": 10274
+      }
+    },
+    {
+      "scenario": "many-edits",
+      "reconnect_order": [
+        "A",
+        "B"
+      ],
+      "engine": "lww",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 50,
+        "min": 50,
+        "max": 50
+      },
+      "serialized_bytes": {
+        "median": 11090,
+        "min": 11090,
+        "max": 11090
+      },
+      "visible_text_bytes": {
+        "median": 11090,
+        "min": 11090,
+        "max": 11090
+      }
+    },
+    {
+      "scenario": "many-edits",
+      "reconnect_order": [
+        "A",
+        "B"
+      ],
+      "engine": "yjs",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "serialized_bytes": {
+        "median": 14496,
+        "min": 14495,
+        "max": 14499
+      },
+      "visible_text_bytes": {
+        "median": 11940,
+        "min": 11940,
+        "max": 11940
+      }
+    },
+    {
+      "scenario": "many-edits",
+      "reconnect_order": [
+        "B",
+        "A"
+      ],
+      "engine": "lww",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 50,
+        "min": 50,
+        "max": 50
+      },
+      "serialized_bytes": {
+        "median": 11090,
+        "min": 11090,
+        "max": 11090
+      },
+      "visible_text_bytes": {
+        "median": 11090,
+        "min": 11090,
+        "max": 11090
+      }
+    },
+    {
+      "scenario": "many-edits",
+      "reconnect_order": [
+        "B",
+        "A"
+      ],
+      "engine": "yjs",
+      "observations": 5,
+      "retained_edits_pct": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "serialized_bytes": {
+        "median": 14496,
+        "min": 14196,
+        "max": 14499
+      },
+      "visible_text_bytes": {
+        "median": 11940,
+        "min": 11940,
+        "max": 11940
+      }
+    }
+  ]
+}
