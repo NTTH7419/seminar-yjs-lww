@@ -1,45 +1,42 @@
-Repository: https://github.com/NTTH7419/seminar-yjs-lww
+[Project repository on GitHub](https://github.com/NTTH7419/seminar-yjs-lww)
 
-# Offline note editing: Yjs versus whole-note LWW
-
-Status: Step 3 analysis, 2026-12-16. The results below are from the official batch.
-
-## Question
+# What survives when two people edit a note offline?
 
 When two users edit different parts of the same note while offline, how does Yjs compare with last-write-wins syncing in retained edits (%) and serialized document size (bytes) after reconnection?
 
-## Setup and comparison
+Imagine a shared meeting note with two empty fields, **Agenda** and **Bring**. Both people open the same note and lose their connection. A writes “Budget review” under Agenda. B writes “Projector” under Bring. Each still sees an empty field where the other person typed.
 
-We compared server-receipt-order, whole-note snapshot LWW against Yjs text synchronization. The baseline chooses the last snapshot received by the simulated server. Both offline snapshots are captured before reconnection.
+With **whole-note last-write-wins (LWW)**, each person sends a complete copy of the note. If the server receives A’s copy and then B’s, it saves B’s copy. Everyone sees “Projector”, but Agenda is empty again. Here, “last” means the order in which the server receives the copies. With **Yjs**, each device sends the changes the server is missing. It can apply A’s insertion to Agenda and B’s to Bring, then send the combined note back to both people. The meeting note illustrates the choices. The measurements below use generated text. [Yjs document updates](https://docs.yjs.dev/api/document-updates) (accessed 2026-12-15).
 
-The two engines receive identical initial text, edit intentions, seeds and reconnect order on the same machine. Each uses its native document representation. Two clients insert unique, equal-length ASCII markers into disjoint sections while updates are withheld. After reconnection, both clients and the server must converge within each engine. No network latency is measured.
+**In the main experiment, Yjs kept 20 of 20 edits and LWW kept 10 of 20.** Saving the Yjs document took a median of 719 extra bytes when A reconnected first and 721 extra bytes when B reconnected first. [Official measurements](results/official/summary.json)
 
-Yjs 13.6.33 uses one shared text, GC enabled and the V1 update format. The official run used a clean clone of commit `9c5276d` on Windows x64 with an Intel Core i5-12500H, Node v24.18.0 and npm 11.16.0. The exact commands and machine details are in the [provenance record](results/official/provenance.json) and [manifest](results/official/manifest.json). The [tagged Yjs manifest](https://raw.githubusercontent.com/yjs/yjs/v13.6.33/package.json) and [Document Updates](https://docs.yjs.dev/api/document-updates) were checked on 2026-12-15.
+## How we measured
 
-## Measurement protocol
+We simulated two devices and a server on one computer. For each pair of runs, both methods received the same starting note, the same insertions at the same positions and the same reconnect order. Each insertion added a short, unique piece of text called a *marker*. Both devices finished editing before either sent changes. We used five fixed seeds (numbers that recreate the same test inputs) for each of five workloads and tried each reconnect order, giving 50 paired comparisons.
 
-Retained edits (%) is 100 times the number of submitted markers present exactly once in final text, divided by the number submitted. A separate text oracle detects content corruption. Serialized document payload (bytes) is full UTF-8 text for LWW and `Y.encodeStateAsUpdate(serverDoc).byteLength` for Yjs, called without a target state vector. We also record UTF-8 bytes of visible final text. The byte count covers the document payload. Its difference between engines includes the extra text preserved by Yjs and the difference between storage representations.
+- **Retained edits (%)** = 100 × markers present exactly once in the final note ÷ markers inserted by both people. We also checked every character against the expected note. A marker at the wrong position would fail that check even if its count looked right.
+- **Serialized document size (bytes)** measures the data needed to save the final note and open it again. For LWW we counted the winning text encoded in UTF-8. For Yjs we counted its full binary document update, including the information used to merge edits. We also counted the UTF-8 bytes of the visible text for each method. Network traffic and storage service metadata fall outside these measurements.
 
-The main scenario uses 10,240 initial bytes and 10 insertions per client. Sensitivity scenarios use 1,024/102,400 bytes with 10 insertions each, and 10,240 bytes with 1/50 insertions each. Five fixed seeds are paired across engines, under both reconnect orders. This yields five observations per scenario/order/engine, summarized using median and min–max. The full protocol and planned checks are in [the Step 1 record](docs/STEP1.md).
+All 50 pairs passed the checks that the devices edited independently, both devices and the server ended with the same text within each method, and the saved bytes restored that text. We ran commit `9c5276d` from a clean clone on Windows x64 (Intel Core i5-12500H), with Node 24.18.0, npm 11.16.0 and Yjs 13.6.33. [Run record](results/official/provenance.json) · [Machine and workload details](results/official/manifest.json) · [Yjs release](https://github.com/yjs/yjs/releases/tag/v13.6.33) (accessed 2026-12-15).
 
-## Findings and recommendation
+## What survived and what it cost
 
-All 50 pairs passed the offline isolation, convergence and restore checks. Across every scenario and reconnect order, Yjs retained **100% [100–100]** and LWW retained **50% [50–50]**. LWW kept the edits from the last client received by the server. In the main scenario that means 20 edits survived with Yjs and 10 survived with LWW.
+Across all workloads and both orders, retention was **100% [100–100] for Yjs** and **50% [50–50] for LWW**. Both people made the same number of insertions, so keeping only the last person's copy kept exactly half. Reversing the order changed *whose* edits survived under LWW.
 
-Serialized document size below is in bytes, shown as median [min–max] with 5 observations per cell. LWW had the same value on every seed under both reconnect orders.
+The table gives saved document size in **bytes**. Each Yjs cell shows the middle of five observations (the median), followed by the smallest and largest in brackets. Each LWW size was identical in all five observations under both orders. A→B means A’s changes reached the server first.
 
-| Scenario | LWW, either order | Yjs, A→B | Yjs, B→A |
-|---|---:|---:|---:|
-| Main | 10,410 [10,410–10,410] | 11,129 [11,071–11,130] | 11,131 [11,127–11,132] |
-| Small note | 1,194 [1,194–1,194] | 1,889 [1,889–1,889] | 1,889 [1,888–1,889] |
-| Large note | 102,570 [102,570–102,570] | 103,340 [103,336–103,343] | 103,340 [103,336–103,343] |
-| Few edits | 10,257 [10,257–10,257] | 10,358 [10,357–10,358] | 10,358 [10,351–10,358] |
-| Many edits | 11,090 [11,090–11,090] | 14,496 [14,495–14,499] | 14,496 [14,196–14,499] |
+| Starting bytes | Edits per person | LWW, either order | Yjs, A→B | Yjs, B→A |
+|---:|---:|---:|---:|---:|
+| **10,240** | **10 (main)** | **10,410** | **11,129 [11,071–11,130]** | **11,131 [11,127–11,132]** |
+| 1,024 | 10 | 1,194 | 1,889 [1,889–1,889] | 1,889 [1,888–1,889] |
+| 102,400 | 10 | 102,570 | 103,340 [103,336–103,343] | 103,340 [103,336–103,343] |
+| 10,240 | 1 | 10,257 | 10,358 [10,357–10,358] | 10,358 [10,351–10,358] |
+| 10,240 | 50 | 11,090 | 14,496 [14,495–14,499] | 14,496 [14,196–14,499] |
 
-For the main scenario, the median Yjs payload was 719 bytes larger for A→B and 721 bytes larger for B→A. The visible text was 10,580 bytes with Yjs and 10,410 with LWW, a 170-byte difference from ten additional markers. Across scenarios, the largest median size gap in bytes was 3,406 in the 50 + 50 edit case. All values can be traced to the [official summary](results/official/summary.json) and [raw runs](results/official/raw/).
+In the main workload, Yjs saved 10,580 bytes of visible text and LWW saved 10,410. Of the extra 719–721 bytes, **170 bytes were the ten edits Yjs preserved**. The remaining 549 or 551 bytes were the difference between Yjs’s encoded document and its visible text. With the same starting note and 50 edits per person, the median gap grew to 3,406 bytes. [Summary by workload](results/official/summary.json) · [Individual runs](results/official/raw/)
 
-Yjs is a good fit for a shared offline note where both users' independent edits should survive. Whole-note LWW remains a simpler policy where each write intentionally replaces the full note, such as a single-writer workflow. This study quantified the document size tradeoff.
+## When to use each method
 
-## Limits
+Choose Yjs for a shared note when both people expect their offline additions to survive. Whole-note LWW fits a workflow where the newest complete copy is the desired outcome, for example when one designated editor replaces a published note. If users can edit together, choosing that policy also means accepting that one person’s additions can disappear.
 
-This study covers insertions into disjoint regions, two clients, and one simulated offline cycle. It does not evaluate overlapping edits, deletion, rich text, real network behavior, long editing histories, or field-level LWW. The fixed seeds represent controlled workloads. Each Yjs replica generates a client ID independently. For example, [main A→B seed 404](results/official/raw/main-AB-404.json) and [the reverse order](results/official/raw/main-BA-404.json) have identical final text hashes and different IDs and serialized sizes. The logged min–max describes this batch. Fresh runs can observe other byte counts.
+These results cover two people inserting plain text in separate sections during one offline session. The workload gives each person equal numbers of edits. Deletions, edits to the same passage, real network delays, or choosing a winner separately for each field would require different experiments. Yjs generates fresh device IDs on each run, so byte counts can vary even for identical final text. The ranges above describe the five observations in each cell. [Paired example, A→B](results/official/raw/main-AB-404.json) · [B→A](results/official/raw/main-BA-404.json) · [Yjs document IDs](https://docs.yjs.dev/api/y.doc) (accessed 2026-12-15).

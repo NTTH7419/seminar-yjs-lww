@@ -1,6 +1,6 @@
 # Kế hoạch seminar: Yjs so với last-write-wins khi chỉnh sửa offline
 
-> Cập nhật 16/12/2026: Bước 1 đã chốt [thiết kế](docs/STEP1.md) và [nguồn](docs/SOURCES.md). Bước 2 đã triển khai và kiểm tra bộ đo, xem [báo cáo kiểm tra](docs/STEP2.md). Bước 3 đã chạy lại từ bản clone sạch của commit `9c5276d`, chốt [batch chính thức](results/official/summary.json) và cập nhật [báo cáo](REPORT.md). Các mốc trong mục 5 là lịch dự kiến ban đầu.
+> Cập nhật 16/12/2026: Sau khi kiểm tra bộ đo và chốt [batch chính thức](results/official/summary.json) từ commit `9c5276d`, nhóm đã hoàn thiện phần tài liệu Bước 4 theo phạm vi hiện tại: [báo cáo](REPORT.md), [hướng dẫn tái lập](README.md) và [nhật ký AI](AI-LOG.md). Bản tự đánh giá được hoãn theo yêu cầu. Slide và bản ghi hình thuộc Bước 5. Các mốc trong mục 5 là lịch dự kiến ban đầu.
 
 ## 1. Câu hỏi và phạm vi
 
@@ -92,6 +92,8 @@ Không dùng dịch vụ mạng ngoài: mô phỏng việc truyền gói bằng 
 - `SELF_ASSESSMENT_REPORT.md`: một hàng cho mỗi tiêu chí 15/30/20/15/10/10 điểm, điểm tự chấm, đường dẫn chứng cứ cụ thể, tổng khớp tên zip, và đoạn ngắn về việc chưa làm được.
 
 ### Bước 5 — Slide, video và nộp
+
+Đã chuẩn bị [bộ slide tiếng Anh](slides.pdf) gồm 6 trang. Slide demo dùng một log chính thức, còn slide kết quả trình bày số liệu theo cả hai thứ tự kết nối lại. Việc quay và kiểm tra video sẽ thực hiện tiếp theo.
 
 - Slide tiếng Anh, chữ/số dễ đọc: (1) câu hỏi, (2) sơ đồ hai client offline và reconnect, (3) baseline và biến cố định, (4) demo lệnh/log, (5) kết quả có `%`, `bytes`, spread, (6) khuyến nghị và giới hạn. Mỗi con số trên slide phải có log tương ứng.
 - Quay talk tối đa 8 phút; mở đầu bằng câu hỏi, cho thấy lệnh đo hoặc log, nói headline number có đơn vị và spread, kết bằng khuyến nghị. Chia phần nói cho từng thành viên. Kiểm tra link trong `TALK.md` bằng cửa sổ không đăng nhập.

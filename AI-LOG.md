@@ -41,3 +41,17 @@ Asked for: committing Step 2, reproducing the measure from a clean clone, and sa
 Kept: the clean-clone run and the evidence the user requested in `results/official/`. The batch was produced from commit `9c5276d` after a fresh install from the lockfile. It includes 50 raw pair records, the summary and the run provenance. The findings in `REPORT.md` were checked against those records.
 Changed: None
 Rejected: Using the Step 2 validation results as the official results. The user required a fresh run from a clean clone and asked to save its raw logs in `results/official/`.
+
+## 2026-12-16 — Step 4: final report and reader instructions
+Tool: Codex (OpenAI).
+Asked for: completing the written report and submission documents for Step 4 in language that a reader new to offline synchronization can follow.
+Kept: the registered research question, the table of official results for both reconnect orders, and the explanation that 170 of the extra bytes in the main case came from the ten additional edits Yjs preserved. The README also kept the commands for running the benchmark and rebuilding the table from the official logs.
+Changed: the user asked for a clearer explanation of the problem for first-time readers. The revised report follows two people editing a meeting note before introducing the metrics. The README walks through one pair of output rows and shows how to check the counts in a raw log.
+Rejected: None
+
+## 2026-12-16 — Step 5: seminar slides
+Tool: Codex (OpenAI).
+Asked for: preparing the English seminar slides for submission.
+Kept: the registered question, the meeting-note example and the official batch. The slides use one raw run to show whose edits survived, then show median and min–max for both reconnect orders in the main case.
+Changed: None
+Rejected: None
