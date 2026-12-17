@@ -53,5 +53,12 @@ Rejected: None
 Tool: Codex (OpenAI).
 Asked for: preparing the English seminar slides for submission.
 Kept: the registered question, the meeting-note example and the official batch. The slides use one raw run to show whose edits survived, then show median and min–max for both reconnect orders in the main case.
+Changed: the user asked to add the three team members with their student IDs and replace the course code on the cover. They later specified the final heading, “AWAD 23KTPM1 - Seminar”, and asked to remove the scope box from the final slide.
+Rejected: None
+
+## 2026-12-16 — Step 5: seminar speaking script
+Tool: Codex (OpenAI).
+Asked for: drafting the talk and giving slide-by-slide directions for presenting the existing deck.
+Kept: the six-slide sequence, the meeting-note example, the saved-run demo and the official results. The Vietnamese script adds timing, screen cues and a fallback for the demo.
 Changed: None
 Rejected: None
